@@ -1,0 +1,31 @@
+<section className="boxes-wrapper">
+        <div className="boxes-header">
+          <h2>Products Offered</h2>
+          <Link to="/products">
+            <button className="see-more-btn">See More</button>
+          </Link>
+          </div>
+
+          <div className="boxes-section">
+          <div className="box">
+            <img src={box1Img} alt="Engine Repair" />
+            <h3>Engine Repair</h3>
+            <p>We provide top-quality engine repair services to keep your car running smoothly.</p>
+          </div>
+          <div className="box">
+            <img src={box2Img} alt="Wheel Alignment" />
+            <h3>Wheel Alignment</h3>
+            <p>Precision wheel alignment for better performance and tire longevity.</p>
+          </div>
+          <div className="box">
+            <img src={box3Img} alt="Oil Change" />
+            <h3>Oil Change</h3>
+            <p>Fast and reliable oil changes using premium products for all car types.</p>
+          </div>
+           <div className="box">
+            <img src={box4Img} alt="Car Detailing" />
+            <h3>Car Detailing</h3>
+            <p>Professional car detailing services to keep your vehicle spotless, shiny, and well-maintained inside and out.</p>
+          </div>
+          </div>
+      </section>
